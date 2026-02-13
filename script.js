@@ -11,4 +11,4 @@ document.getElementById("subscriberCount").innerText = "46353+";
 // ---- AUTO REDIRECT AFTER 5 SECONDS ---- //
 setTimeout(function () {
     window.location.href = "https://t.me/+Y7h80UunW8g2M2Y1"; 
-}, 5000);
+}, 30000);
